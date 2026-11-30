@@ -595,7 +595,9 @@
       if (!entries.length) {
         const item = element('li', '');
         item.className = 'roster-entry';
-        item.append(bi('（無）', '(None)'));
+        const empty = element('p', '');
+        empty.append(bi('（無）', '(None)'));
+        item.append(empty);
         list.append(item);
       }
       entries.forEach(entry => {
